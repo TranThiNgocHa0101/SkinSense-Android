@@ -1,0 +1,47 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Skinsense"
+        tools:targetApi="31">
+
+        <!-- sign là activity khởi động đầu tiên -->
+        <activity android:name=".Login.sign" android:exported="true" />
+        <activity
+            android:name=".Login.Login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".client.OnboardingActivity" />
+        <activity android:name=".Login.Cycle" android:exported="true" />
+        <activity android:name=".client.CamActivity"></activity>
+        <activity android:name=".client.CycleFormActivity"></activity>
+        <activity android:name=".MainActivity" android:exported="true"/>
+        <activity android:name=".Login.LoginSucess"></activity>
+        <activity android:name=".admin.admin"></activity>
+        <activity android:name=".Login.signbutton"></activity>
+        <activity android:name=".data.uploadImg"></activity>
+        <activity android:name=".client.morning_cycle"></activity>
+        <activity android:name=".client.Evening_rout"></activity>
+        <activity android:name=".admin.genki_add"></activity>
+        <activity android:name=".client.genki_rout"></activity>
+        <activity android:name=".admin.Cycle_mana"></activity>
+        <activity android:name=".admin.Edit_cycle"></activity>
+        <activity android:name=".client.special_rout"></activity>
+
+    </application>
+</manifest>

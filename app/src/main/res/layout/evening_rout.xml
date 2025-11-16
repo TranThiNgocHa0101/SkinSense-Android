@@ -1,0 +1,401 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:padding="0dp"
+    android:background="#E0F7FF">
+    <ScrollView
+        android:id="@+id/evening_rout"
+        tools:context=".client.Evening_rout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="0dp"
+        android:background="#E0F7FF"
+      >
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Khung chứa chu trình buổi sáng -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_height="178dp"
+            android:layout_marginBottom="0dp"
+            android:background="@drawable/morning_rout">
+
+            <!-- ImageView mô tả hình ảnh chu trình -->
+            <ImageButton
+                android:id="@+id/imageView6"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:background="#F4EFF3"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_arrow_back_24" />
+
+            <!-- TextView mô tả chu trình buổi sáng -->
+
+            <!-- ImageButton "Next" -->
+
+            <TextView
+                android:layout_width="181dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="50dp"
+                android:layout_toEndOf="@+id/imageView6"
+                android:text="Quy trình buổi tối "
+                android:textSize="20dp" />
+
+            <ImageButton
+                android:id="@+id/imageButton2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:background="#F4EFF3"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_today_24" />
+
+        </RelativeLayout>
+
+        <!-- RelativeLayout chứa hình ảnh mặt trời -->
+
+        <!-- Nội dung các bước -->
+
+        <RelativeLayout
+            android:layout_width="399dp"
+            android:layout_height="144dp"
+            android:layout_marginTop="-75dp"
+            android:clipChildren="false">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_centerInParent="true"
+                android:background="#F4EFF3"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_7" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="189dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="#E0F7FF">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="165dp"
+                android:background="@drawable/background_circle">
+
+                <TextView
+                    android:id="@+id/textContent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="16dp"
+                    android:text="BƯỚC 1 : TẨY TRANG  "
+                    android:textColor="@color/black"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/imageContent"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_margin="16dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="30dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/baseline_navigate_next_24" />
+
+                <RelativeLayout
+                    android:layout_width="337dp"
+                    android:layout_height="93dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="14dp"
+                    android:layout_marginBottom="19dp"
+                    android:background="@drawable/bottom_left">
+
+                    <ImageView
+                        android:id="@+id/step1Image"
+                        android:layout_width="52dp"
+                        android:layout_height="65dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="#F4C2D7"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_4" />
+
+                    <TextView
+                        android:id="@+id/step1Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_toEndOf="@id/step1Image"
+                        android:text=""
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+
+                    <ImageButton
+                        android:id="@+id/imageButton"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_margin="16dp"
+                        android:background="@drawable/background_circle"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/baseline_shopping_bag_24" />
+                </RelativeLayout>
+
+            </RelativeLayout>
+        </RelativeLayout>
+        <!-- BƯỚC 1: SỮA RỬA MẶT -->
+
+        <!-- background_oki 3 -->
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="142dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="20dp"
+            android:background="#E0F7FF">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/background_circle">
+
+                <TextView
+                    android:id="@+id/textContent3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="16dp"
+                    android:text="BƯỚC 2 : SỮA RỬA MẶT"
+                    android:textColor="@color/black"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/imageContent3"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_margin="16dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="30dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/baseline_navigate_next_24" />
+
+                <RelativeLayout
+                    android:layout_width="338dp"
+                    android:layout_height="83dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="18dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/bottom_left">
+
+                    <ImageView
+                        android:id="@+id/step2Image"
+                        android:layout_width="52dp"
+                        android:layout_height="65dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="#F4C2D7"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_5" />
+
+                    <TextView
+                        android:id="@+id/step2Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_toEndOf="@id/step2Image"
+                        android:text=""
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+
+
+                    <ImageButton
+                        android:id="@+id/imageButton3"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_margin="16dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="-2dp"
+                        android:background="@drawable/background_circle"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/baseline_shopping_bag_24" />
+                </RelativeLayout>
+
+
+            </RelativeLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="368dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="20dp"
+            android:background="#E0F7FF" />
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="145dp"
+
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/background_circle">
+
+            <TextView
+                android:id="@+id/textContent4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:text="BƯỚC 3 : KEM DƯỠNG ẨM "
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imageContent4"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentEnd="true"
+                android:layout_margin="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="43dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_navigate_next_24" />
+
+            <RelativeLayout
+                android:layout_width="337dp"
+                android:layout_height="93dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="41dp"
+                android:layout_marginBottom="13dp"
+                android:background="@drawable/bottom_left">
+
+                <ImageView
+                    android:id="@+id/step3Image"
+                    android:layout_width="52dp"
+                    android:layout_height="65dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="1dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="#F4C2D7"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_6" />
+
+                <TextView
+                    android:id="@+id/step3Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_toEndOf="@id/step3Image"
+                    android:text=""
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+
+
+                <ImageButton
+                    android:id="@+id/imageButton4"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_margin="16dp"
+                    android:background="@drawable/background_circle"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/baseline_shopping_bag_24" />
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="435dp"
+            android:layout_height="37dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:background="#E0F7FF" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="#E0F7FF">
+
+
+            <TextView
+                android:id="@+id/textContent5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="16dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="Bạn sẽ được đảm bảo chất lượng và dược tư vấn từ chuyên gia ."
+                android:textColor="#6E543C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+    </LinearLayout>
+    </ScrollView>
+<include
+android:id="@+id/activity_main"
+layout="@layout/activity_main"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_alignParentBottom="true" />
+</RelativeLayout>

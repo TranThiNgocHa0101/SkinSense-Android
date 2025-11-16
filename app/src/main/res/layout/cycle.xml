@@ -1,0 +1,284 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="0dp"
+
+    android:background="#E0F7FF">
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+    <ScrollView
+        android:id="@+id/cycle"
+        tools:context=".Login.LoginSucess"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/activity_main"
+        android:padding="0dp"
+        android:background="#E0F7FF"
+        >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- RelativeLayout chứa TextView và ImageView -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="0dp"
+            android:background="@drawable/background_circle">
+
+            <!-- TextView mô tả -->
+            <TextView
+                android:id="@+id/textContent"
+                android:layout_width="163dp"
+                android:layout_height="122dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="16dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="0dp"
+                android:text="AI tạo chu trình từ dữ liệu da của bạn, giúp cải thiện da của bạn mỗi ngày"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <!-- ImageView nằm góc dưới bên phải -->
+            <ImageView
+                android:id="@+id/imageContent"
+                android:layout_width="150dp"
+                android:layout_height="130dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_margin="16dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img" />
+
+        </RelativeLayout>
+
+        <!-- LinearLayout chứa các button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Button "Chu trình cơ bản" -->
+            <Button
+                android:layout_margin="16dp"
+                android:id="@+id/btn_cycle_base"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Chu trình cơ bản" />
+
+            <!-- Button "Chu trình đặc trị" -->
+
+            <!-- ImageView với icon -->
+            <ImageButton
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="16dp"
+                android:id="@+id/btnexit_cycle"
+                android:src="@drawable/baseline_exit_to_app_24" />
+        </LinearLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chu trình cải thiện "
+                android:textStyle="bold"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="20dp"/>
+
+        </RelativeLayout>
+
+        <!-- RelativeLayout cho nội dung chăm sóc da -->
+        <RelativeLayout
+            android:layout_width="360dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_left"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp">
+
+            <!-- TextView mô tả nội dung chăm sóc da -->
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="9dp"
+                android:lineSpacingExtra="8dp"
+                android:text="Chăm sóc da hằng ngày\n Thực hiện các bước chăm sóc da cơ bản chuẩn chuyên gia .\n Giúp làm sạch da, lấy bỏ bã nhờn, bụi bẩn, giữ cho da thông thoáng.\n Cung cấp độ cần thiết , tạo điều kiện cho làn da khỏe mạnh .\n Bảo vệ tối ưu , hạn chế tác động của tia UV lên da \n"
+                android:textSize="18sp" />
+
+            <!-- TextView cho ngày tạo -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="9dp"
+                android:layout_marginTop="9dp"
+                android:layout_marginEnd="52dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="0dp"
+                android:lineSpacingExtra="8dp"
+                android:text="Đã tạo 27/4/2020"
+                android:textSize="15sp"
+                android:textStyle="italic" />
+        </RelativeLayout>
+
+        <!-- RelativeLayout cho chu trình buổi sáng -->
+        <RelativeLayout
+            android:layout_width="360dp"
+            android:layout_height="100dp"
+            android:background="@drawable/backgroud_oki"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp">
+
+            <!-- ImageView mô tả hình ảnh chu trình -->
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="#F4C2D7"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_1" />
+
+            <!-- TextView mô tả chu trình buổi sáng -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chu trình buổi sáng\n 7:00, Mỗi ngày"
+                android:textSize="18sp"
+                android:layout_marginEnd="100dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="100dp" />
+
+            <!-- ImageButton "Next" -->
+            <ImageButton
+                android:id="@+id/imageButton2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:background="#F4C2D7"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_navigate_next_24" />
+        </RelativeLayout>
+
+        <!-- RelativeLayout cho chu trình buổi thời tiết -->
+        <RelativeLayout
+            android:layout_width="360dp"
+            android:layout_height="100dp"
+            android:background="@drawable/morning_oki2"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp">
+
+            <!-- ImageView mô tả hình ảnh chu trình -->
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:background="#27A4F2"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_8" />
+
+            <!-- TextView mô tả chu trình buổi tối -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chu trình theo thời tiết"
+                android:textSize="18sp"
+                android:layout_marginEnd="100dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="100dp" />
+
+            <!-- ImageButton "Next" -->
+            <ImageButton
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="#27A4F2"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:id="@+id/btn_genki"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_navigate_next_24" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="360dp"
+            android:layout_height="100dp"
+            android:background="@drawable/backgroud_ne"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp">
+
+            <!-- ImageView mô tả hình ảnh chu trình -->
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:background="#F4C2D7"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_2" />
+
+            <!-- TextView mô tả chu trình buổi tối -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chu trình buổi tối\n 21:00, Mỗi ngày"
+                android:textSize="18sp"
+                android:layout_marginEnd="100dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="100dp" />
+
+            <!-- ImageButton "Next" -->
+            <ImageButton
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="#A78FFD"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_margin="16dp"
+                android:id="@+id/btn_evening"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_navigate_next_24" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="360dp"
+
+            android:layout_height="360dp"
+            android:background="@drawable/bottom_left"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp">
+
+        </RelativeLayout>
+
+    </LinearLayout>
+    </ScrollView>
+
+    <include
+        android:id="@+id/activity_main"
+        layout="@layout/activity_main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+</RelativeLayout>
+
+

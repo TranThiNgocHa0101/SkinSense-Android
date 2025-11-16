@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Skinsense</string>
+    <string-array name="cycles">
+        <item>Chu kỳ 1</item>
+        <item>Chu kỳ 2</item>
+        <item>Chu kỳ 3</item>
+        <item>Chu kỳ 4</item>
+    </string-array>
+</resources>

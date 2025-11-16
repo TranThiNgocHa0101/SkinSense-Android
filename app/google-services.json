@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912567939105",
+    "project_id": "skinsense2-f4f3c",
+    "storage_bucket": "skinsense2-f4f3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912567939105:android:d569ac1e00deae022a7360",
+        "android_client_info": {
+          "package_name": "com.example.skinsense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApnuI3QEcz42lejIlnJc8-TFZ9qDL4EYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

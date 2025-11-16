@@ -1,0 +1,11 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid android:color="#FFFFFF" /> <!-- màu nền trắng -->
+
+    <stroke
+        android:width="2dp"
+        android:color="@android:color/transparent" /> <!-- Viền trong suốt -->
+
+    <corners android:radius="20dp" /> <!-- độ bo tròn -->
+</shape>
